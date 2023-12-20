@@ -13,6 +13,11 @@ Fenrir Engine aims to be a data-driven game engine that uses modern C++ features
 * Lessons learned from past projects
 * Inspiration for the new engine
 
+## Inspiration
+* Bevy Game Engine
+* S&Box
+* Entt ECS (Used under the hood for our own ECS)
+
 # Goals and Objectives
 * The vision for the engine
 * Key features and benefits
