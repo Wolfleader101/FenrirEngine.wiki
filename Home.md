@@ -5,6 +5,9 @@ Welcome to the FenrirEngine wiki!
 * Target audience for the engine
 * High-level overview of the engine capabilities
 
+Fenrir Engine aims to be a data-driven game engine that uses modern C++ features to allow you to create robust games. We have drawn inspiration from the Bevy game engine. Fenrir is designed to let you build your own systems or use some of our prebuilt systems and is designed to be multi-threaded friendly out of the box. This means you're not tied to using any of the systems included in the engine. You can instead build your own! However, we do provide many of these systems out of the box for you.
+
+
 # Background
 * Summary of your experience with previous engines
 * Lessons learned from past projects
